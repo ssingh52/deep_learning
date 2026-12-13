@@ -11,12 +11,12 @@ y = 2*torch.dot(x, x)
 
 print(f'Values of x before backward propagation - {x}')
 print(f'Values of y before backward propation - {y}')
-y.backward()
+y.backward(retain_graph=True)
 
 print(f'Values of x.grad after first backward propagation - {x.grad}')
 print(f'Values of y.grad after first backward propagation - {y.grad}')
 
-y.backward()
+y.backward(retain_graph=True)
 
 print(f'Values of x.grad after second backward propagation - {x.grad}')
 print(f'Values of y.grad after second backward propagation - {y.grad}')
