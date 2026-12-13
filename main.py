@@ -14,7 +14,7 @@ print(f'Values of y before backward propation - {y}')
 y.backward()
 
 print(f'Values of x.grad after first backward propagation - {x.grad}')
-print(f'Values of y after first backward propagation - {y}')
+print(f'Values of y.grad after first backward propagation - {y.grad}')
 
 y.backward()
 
