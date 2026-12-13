@@ -18,6 +18,6 @@ print(f'Values of y.grad after first backward propagation - {y.grad}')
 
 y.backward()
 
-print(f'Values of x after second backward propagation - {x.grad}')
-print(f'Values of y after second backward propagation - {y}')
+print(f'Values of x.grad after second backward propagation - {x.grad}')
+print(f'Values of y.grad after second backward propagation - {y.grad}')
 
