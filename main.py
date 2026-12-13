@@ -5,4 +5,19 @@ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 device_name = torch.cuda.get_device_name(device) if device.type == "cuda" else "CPU"
 print(f"Using device: {device_name}")
 
-print('hello')
+x = torch.arange(4.0)
+x.requires_grad_(True)
+y = 2*torch.dot(x*x)
+
+print(f'Values of x before backward propagation - {x}')
+print(f'Values of y before backward propation - {y}')
+y.backward()
+
+print(f'Values of x after first backward propagation - {x}')
+print(f'Values of y after first backward propagation - {y}')
+
+y.backward()
+
+print(f'Values of x after second backward propagation - {x}')
+print(f'Values of y after second backward propagation - {y}')
+
