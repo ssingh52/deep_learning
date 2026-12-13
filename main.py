@@ -13,11 +13,11 @@ print(f'Values of x before backward propagation - {x}')
 print(f'Values of y before backward propation - {y}')
 y.backward()
 
-print(f'Values of x after first backward propagation - {x}')
+print(f'Values of x.grad after first backward propagation - {x.grad}')
 print(f'Values of y after first backward propagation - {y}')
 
 y.backward()
 
-print(f'Values of x after second backward propagation - {x}')
+print(f'Values of x after second backward propagation - {x.grad}')
 print(f'Values of y after second backward propagation - {y}')
 
